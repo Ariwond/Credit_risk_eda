@@ -1,0 +1,12 @@
+data/
+client_aggregates/
+*.csv
+*.parquet
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
